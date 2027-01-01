@@ -15,9 +15,6 @@ document.addEventListener("DOMContentLoaded", () => {
   applyExploreFilters();
 });
 
-/**
- * Dynamically extracts unique categories from samplePhotos and builds filter buttons.
- */
 function renderCategoryFilters() {
   const filterContainer = document.getElementById("categoryFilters");
   if (!filterContainer) return;
