@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a FrameSpace photographer account and share your visual stories.">
+  <title>Register — FrameSpace</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <script src="js/main.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo">Frame<span>Space</span></a>
+
+      <button
+        type="button"
+        id="navToggle"
+        class="nav-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+      >
+        Menu
+      </button>
+
+      <nav id="navMenu" class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="explore.html" class="nav-link">Explore</a></li>
+          <li><a href="upload.html" class="nav-link">Upload</a></li>
+          <li><a href="profile.html" class="nav-link">Profile</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container auth-wrapper">
+        <div class="auth-card">
+          <div class="auth-card-header">
+            <h1>Join FrameSpace</h1>
+            <p class="section-subtitle">Create your photographer profile and connect with the community.</p>
+          </div>
+
+          <form id="registerForm" class="auth-form" novalidate>
+            <div>
+              <label for="regFullName" class="form-label">Full Name</label>
+              <input
+                type="text"
+                id="regFullName"
+                class="form-input"
+                placeholder="e.g., Nusrat Jahan"
+              >
+            </div>
+
+            <div class="form-row-2">
+              <div>
+                <label for="regUsername" class="form-label">Username</label>
+                <input
+                  type="text"
+                  id="regUsername"
+                  class="form-input"
+                  placeholder="e.g., nusrat_frames"
+                >
+              </div>
+
+              <div>
+                <label for="regLocation" class="form-label">Location</label>
+                <input
+                  type="text"
+                  id="regLocation"
+                  class="form-input"
+                  placeholder="e.g., Dhaka, Bangladesh"
+                >
+              </div>
+            </div>
+
+            <div>
+              <label for="regEmail" class="form-label">Email Address</label>
+              <input
+                type="email"
+                id="regEmail"
+                class="form-input"
+                placeholder="you@example.com"
+                autocomplete="email"
+              >
+            </div>
+
+            <div>
+              <label for="regInterests" class="form-label">Photography Interests</label>
+              <input
+                type="text"
+                id="regInterests"
+                class="form-input"
+                placeholder="e.g., Street, Portrait, 35mm"
+              >
+            </div>
+
+            <div>
+              <label for="regBio" class="form-label">Short Bio</label>
+              <textarea
+                id="regBio"
+                class="form-textarea"
+                placeholder="Tell the community about your photography style..."
+              ></textarea>
+            </div>
+
+            <div class="form-row-2">
+              <div>
+                <label for="regPassword" class="form-label">Password</label>
+                <input
+                  type="password"
+                  id="regPassword"
+                  class="form-input"
+                  placeholder="Min 6 characters"
+                  autocomplete="new-password"
+                >
+              </div>
+
+              <div>
+                <label for="regConfirmPassword" class="form-label">Confirm Password</label>
+                <input
+                  type="password"
+                  id="regConfirmPassword"
+                  class="form-input"
+                  placeholder="Repeat password"
+                  autocomplete="new-password"
+                >
+              </div>
+            </div>
+
+            <p id="registerError" class="form-error" hidden></p>
+
+            <button type="submit" class="btn btn-primary">Create Account</button>
+          </form>
+
+          <p class="auth-footer-note">
+            Already a member? <a href="login.html" class="text-link">Log in here</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-bottom">
+        &copy; <span id="currentYear">2026</span> FrameSpace &mdash; A Community Beyond the Frame.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
