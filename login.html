@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Log in to your FrameSpace photographer account.">
+  <title>Login — FrameSpace</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <script src="js/main.js" defer></script>
+  <script src="js/auth.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo">Frame<span>Space</span></a>
+
+      <button
+        type="button"
+        id="navToggle"
+        class="nav-toggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+      >
+        Menu
+      </button>
+
+      <nav id="navMenu" class="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="explore.html" class="nav-link">Explore</a></li>
+          <li><a href="upload.html" class="nav-link">Upload</a></li>
+          <li><a href="profile.html" class="nav-link">Profile</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container auth-wrapper">
+        <div class="auth-card">
+          <div class="auth-card-header">
+            <h1>Welcome Back</h1>
+            <p class="section-subtitle">Log in to share photographs, like stories, and save your favourite frames.</p>
+          </div>
+
+          <form id="loginForm" class="auth-form" novalidate>
+            <div>
+              <label for="loginIdentifier" class="form-label">Email or Username</label>
+              <input
+                type="text"
+                id="loginIdentifier"
+                class="form-input"
+                placeholder="e.g., gsshopnil or shopnil@framespace.local"
+                autocomplete="username"
+              >
+            </div>
+
+            <div>
+              <label for="loginPassword" class="form-label">Password</label>
+              <input
+                type="password"
+                id="loginPassword"
+                class="form-input"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+              >
+            </div>
+
+            <p id="loginError" class="form-error" hidden></p>
+
+            <button type="submit" class="btn btn-primary">Log In</button>
+          </form>
+
+          <p class="auth-footer-note">
+            New to FrameSpace? <a href="register.html" class="text-link">Create an account</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-bottom">
+        &copy; <span id="currentYear">2026</span> FrameSpace &mdash; A Community Beyond the Frame.
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
