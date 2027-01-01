@@ -47,6 +47,25 @@
   border-bottom-color: var(--accent-gold);
 }
 
+.nav-auth-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.nav-user-pill {
+  font-size: 0.85rem;
+  color: var(--accent-gold);
+  border: 1px solid var(--border-color);
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-sm);
+}
+
+.nav-auth-btn {
+  padding: 0.38rem 0.8rem;
+  font-size: 0.85rem;
+}
+
 .nav-toggle {
   display: none;
   background: transparent;
@@ -544,6 +563,40 @@
   color: var(--text-primary);
   border-radius: var(--radius-sm);
   font-size: 0.9rem;
+}
+
+.auth-wrapper {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.auth-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: var(--space-xl);
+}
+
+.auth-card-header {
+  margin-bottom: var(--space-lg);
+}
+
+.auth-card-header h1 {
+  font-size: 2rem;
+  margin-bottom: var(--space-xs);
+}
+
+.auth-form {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.auth-footer-note {
+  margin-top: var(--space-lg);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--border-color);
+  font-size: 0.9rem;
+  text-align: center;
 }
 
 .explore-toolbar {
